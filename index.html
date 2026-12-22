@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23004A87'/%3E%3Cpath d='M18 8v20M8 18h20' stroke='%23FFFFFF' stroke-width='3.6' stroke-linecap='round'/%3E%3Ccircle cx='27' cy='9' r='3.5' fill='%2300AEA9'/%3E%3C/svg%3E" />
+  <title>Shawnee Health | Compassionate Healthcare Across Southern Illinois (Interactive Redesign Prototype)</title>
+  <meta name="description" content="Shawnee Health Service and Development Corporation (SHSDC) — nonprofit Federally Qualified Health Center providing primary care, dental, OB/GYN, behavioral health, pharmacy, and same-day walk-in care across 15 locations in Jackson and Williamson counties, Illinois." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Answer Engine Optimization (AEO) & Local SEO: Structured Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalOrganization",
+        "@id": "https://www.shawneehealth.com/#organization",
+        "name": "Shawnee Health Service and Development Corporation",
+        "alternateName": "Shawnee Health",
+        "url": "https://www.shawneehealth.com/",
+        "telephone": "+1-618-519-9200",
+        "email": "shsinfo@shsdc.org",
+        "description": "Nonprofit Federally Qualified Health Center (FQHC) serving Southern Illinois across 15 locations in Jackson and Williamson counties with primary care, OB/GYN, pediatric and adult dental, pharmacy, behavioral health, same-day walk-in care, and school-based health centers.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "109 California Street, P.O. Box 577",
+          "addressLocality": "Carterville",
+          "addressRegion": "IL",
+          "postalCode": "62918",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          { "@type": "AdministrativeArea", "name": "Jackson County, Illinois" },
+          { "@type": "AdministrativeArea", "name": "Williamson County, Illinois" }
+        ],
+        "availableLanguage": ["English", "Spanish", "Arabic", "Chinese"],
+        "isAcceptingNewPatients": true
+      },
+      {
+        "@type": "MedicalClinic",
+        "name": "Shawnee Health, Same Day Walk-In Care",
+        "parentOrganization": { "@id": "https://www.shawneehealth.com/#organization" },
+        "telephone": "+1-618-519-9200",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "404 S. Lewis Lane",
+          "addressLocality": "Carbondale",
+          "addressRegion": "IL",
+          "postalCode": "62901",
+          "addressCountry": "US"
+        },
+        "openingHoursSpecification": [
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "19:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "17:00" },
+          { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "16:00" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Shawnee Health accept patients without health insurance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. As a Federally Qualified Health Center (FQHC), Shawnee Health welcomes all patients regardless of ability to pay. Uninsured and underinsured patients may qualify for the Sliding Fee Discount Program based on household size and income, and enrollment navigators assist with Medicaid, Medicare, and Marketplace coverage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I get same-day walk-in care at Shawnee Health?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Shawnee Health Same Day Walk-In Care is located at 404 S. Lewis Lane, Carbondale, IL 62901. No appointment is needed. Hours are Monday–Friday 8:00 am–7:00 pm, Saturday 8:00 am–5:00 pm, and Sunday 11:00 am–4:00 pm (last intake 15 minutes before close)."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToMain">Skip to main content</a>
+
+  <!-- Prototype Banner -->
+  <div class="prototype-ribbon" role="region" aria-label="Interactive Redesign Prototype Notice">
+    <div class="container prototype-ribbon__inner">
+      <p class="prototype-ribbon__text">
+        <strong>Interactive Redesign Prototype</strong> prepared by <strong>DynamicDuo LLC</strong> for Shawnee Health (SHSDC) &middot; Built with verified clinic data &amp; WCAG 2.2 AA contrast compliance.
+      </p>
+      <a class="prototype-ribbon__link" href="#wcag-audit">View WCAG 2.2 AA Palette Audit</a>
+    </div>
+  </div>
+
+  <!-- Top Utility Bar (Self-Service & 1-Click Careers + 4-Language Switcher) -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__contact">
+        <a href="tel:6185199200" class="utility-link utility-link--phone">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>(618) 519-9200</span>
+        </a>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <span class="utility-text">TTY: <a href="tel:711" class="utility-link">711</a></span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <span class="utility-text">Para Español: <a href="tel:6185199200" class="utility-link">Opción 9</a></span>
+      </div>
+
+      <div class="utility-bar__actions">
+        <a href="https://www.shawneehealth.com/join-our-team/" target="_blank" rel="noopener noreferrer" class="utility-careers" data-i18n="careersOneClick">
+          Careers &amp; Open Jobs
+        </a>
+        <div class="lang-switcher" role="group" aria-label="Select Language">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false" lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false" lang="ar">العربية</button>
+          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false" lang="zh-Hans">中文</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Header Navigation -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="9" fill="#004A87"/>
+            <path d="M18 8v20M8 18h20" stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round"/>
+            <circle cx="27" cy="9" r="3.5" fill="#00AEA9"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Shawnee Health</span>
+          <span class="brand__sub" data-i18n="brandSub">Southern Illinois Community Health</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="primary-nav__list">
+          <li><a href="#clinic-finder" data-i18n="navLocations">Locations (15)</a></li>
+          <li><a href="#services" data-i18n="navServices">Services</a></li>
+          <li><a href="#same-day" data-i18n="navSameDay">Same-Day Care</a></li>
+          <li><a href="#financial-help" data-i18n="navFinancial">Sliding Fee &amp; Aid</a></li>
+          <li><a href="#careers" data-i18n="navCareers">Join Our Team</a></li>
+        </ul>
+        <div class="primary-nav__cta">
+          <button type="button" class="btn btn--teal btn--sm" data-external-url="https://14668-2.portal.athenahealth.com/" data-external-name="Shawnee Health athenahealth Patient Portal" data-external-desc="You are leaving shawneehealth.com to open Shawnee Health's secure, HIPAA-protected athenahealth Patient Portal for scheduling, lab results, messages, and bill pay." data-i18n="btnPortal">
+            Patient Portal
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero + Immediate Patient Action Bar -->
+    <section id="top" class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <div class="eyebrow">
+              <span class="eyebrow__dot" aria-hidden="true"></span>
+              <span data-i18n="heroEyebrow">Federally Qualified Health Center &middot; Jackson &amp; Williamson Counties</span>
+            </div>
+            <h1 id="hero-heading" data-i18n="heroTitle">Compassionate, affordable healthcare close to home.</h1>
+            <p class="hero__lead" data-i18n="heroLead">
+              Primary care, pediatric &amp; adult dental, OB/GYN, behavioral health, pharmacy, and 7-day walk-in care across 15 Southern Illinois locations. Everyone is welcome—insured, Medicaid, Medicare, or uninsured.
+            </p>
+            <div class="hero__actions">
+              <a href="#clinic-finder" class="btn btn--primary" data-i18n="ctaFindCare">Find a Clinic in 3 Taps</a>
+              <a href="tel:6185199200" class="btn btn--outline" data-i18n="ctaCallNow">Call (618) 519-9200</a>
+            </div>
+            <p class="hero__note" data-i18n="heroNote">
+              <strong>After hours?</strong> Call <a href="tel:6185199200">(618) 519-9200</a> and press <strong>Option #1</strong> for our On-Call Provider. For emergencies, call <strong>911</strong>.
+            </p>
+          </div>
+
+          <!-- Clinical Quick-Status Card (Clean, Scannable, Zero Clutter) -->
+          <aside class="hero-card" aria-label="Same-Day Walk-In Care & Quick Facts">
+            <div class="hero-card__header">
+              <span class="status-pill status-pill--open">
+                <span class="status-pill__dot" aria-hidden="true"></span>
+                <span data-i18n="sameDayBadge">Open 7 Days a Week</span>
+              </span>
+              <h2 class="hero-card__title" data-i18n="sameDayCardTitle">Same-Day Walk-In Care</h2>
+            </div>
+            <p class="hero-card__desc" data-i18n="sameDayCardDesc">
+              No appointment needed for minor illnesses, fevers, flu, sprains, rashes, cuts, or allergies.
+            </p>
+            <dl class="hero-card__facts">
+              <div>
+                <dt data-i18n="labelAddress">Location</dt>
+                <dd>404 S. Lewis Lane, Carbondale, IL 62901</dd>
+              </div>
+              <div>
+                <dt data-i18n="labelHours">Hours</dt>
+                <dd>Mon–Fri: 8am–7pm &middot; Sat: 8am–5pm &middot; Sun: 11am–4pm</dd>
+              </div>
+              <div>
+                <dt data-i18n="labelIntake">Last Intake</dt>
+                <dd>15 minutes before closing</dd>
+              </div>
+            </dl>
+            <div class="hero-card__footer">
+              <a href="tel:6185199200" class="btn btn--teal btn--full">Call Same-Day Care: (618) 519-9200</a>
+            </div>
+          </aside>
+        </div>
+
+        <!-- 5 Immediate Self-Service Patient Action Cards -->
+        <div class="action-bar" role="region" aria-label="Immediate Patient Actions">
+          <button type="button" class="action-tile" data-external-url="https://14668-2.portal.athenahealth.com/" data-external-name="Shawnee Health athenahealth Patient Portal" data-external-desc="You are leaving shawneehealth.com for Shawnee Health's secure athenahealth Patient Portal to book appointments, check lab results, or message your care team.">
+            <span class="action-tile__icon action-tile__icon--blue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </span>
+            <span class="action-tile__body">
+              <span class="action-tile__title" data-i18n="tileBook">Book Appointment</span>
+              <span class="action-tile__sub" data-i18n="tileBookSub">Online via Patient Portal or phone</span>
+            </span>
+          </button>
+
+          <button type="button" class="action-tile" data-external-url="https://14668-2.portal.athenahealth.com/" data-external-name="Shawnee Health athenahealth Patient Portal" data-external-desc="You are leaving shawneehealth.com for Shawnee Health's HIPAA-protected athenahealth Patient Portal (log in or register).">
+            <span class="action-tile__icon action-tile__icon--teal" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </span>
+            <span class="action-tile__body">
+              <span class="action-tile__title" data-i18n="tilePortal">Patient Portal</span>
+              <span class="action-tile__sub" data-i18n="tilePortalSub">Labs, messages &amp; forms (athenahealth)</span>
+            </span>
+          </button>
+
+          <a href="#clinic-finder" class="action-tile">
+            <span class="action-tile__icon action-tile__icon--navy" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span class="action-tile__body">
+              <span class="action-tile__title" data-i18n="tileLocations">Find a Clinic</span>
+              <span class="action-tile__sub" data-i18n="tileLocationsSub">15 sites in 4 Southern IL towns</span>
+            </span>
+          </a>
+
+          <a href="#financial-help" class="action-tile">
+            <span class="action-tile__icon action-tile__icon--gold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <span class="action-tile__body">
+              <span class="action-tile__title" data-i18n="tileAid">Sliding Fee &amp; Aid</span>
+              <span class="action-tile__sub" data-i18n="tileAidSub">Medicaid, uninsured &amp; enrollment help</span>
+            </span>
+          </a>
+
+          <button type="button" class="action-tile" data-external-url="https://14668-2.portal.athenahealth.com/" data-external-name="Shawnee Health Online Bill Pay" data-external-desc="You are leaving shawneehealth.com to pay your bill securely inside Shawnee Health's athenahealth Patient Portal.">
+            <span class="action-tile__icon action-tile__icon--red" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            </span>
+            <span class="action-tile__body">
+              <span class="action-tile__title" data-i18n="tilePay">Pay Your Bill</span>
+              <span class="action-tile__sub" data-i18n="tilePaySub">Fast online payment via Portal</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 15-Location Clinic & Service Finder -->
+    <section id="clinic-finder" class="section section--tinted" aria-labelledby="finder-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="finderKicker">Interactive Directory &middot; 3 Taps to Care</p>
+          <h2 id="finder-heading" data-i18n="finderTitle">Find a Shawnee Health Clinic Near You</h2>
+          <p class="section-sub" data-i18n="finderSub">
+            Filter all 15 verified Shawnee Health locations across Carbondale, Carterville, Marion, and Murphysboro by town or specialty.
+          </p>
+        </div>
+
+        <div class="finder-controls" role="search" aria-label="Filter Shawnee Health clinics">
+          <div class="finder-controls__row">
+            <div class="filter-group">
+              <span class="filter-label" id="town-filter-label" data-i18n="filterTown">1. Choose Town</span>
+              <div class="pill-group" role="group" aria-labelledby="town-filter-label" id="town-pills">
+                <button type="button" class="pill is-active" data-town="all" aria-pressed="true">All Towns (15)</button>
+                <button type="button" class="pill" data-town="Carbondale" aria-pressed="false">Carbondale</button>
+                <button type="button" class="pill" data-town="Carterville" aria-pressed="false">Carterville</button>
+                <button type="button" class="pill" data-town="Marion" aria-pressed="false">Marion</button>
+                <button type="button" class="pill" data-town="Murphysboro" aria-pressed="false">Murphysboro</button>
+              </div>
+            </div>
+
+            <div class="finder-search">
+              <label for="clinic-search-input" class="filter-label" data-i18n="filterKeyword">Search Clinic or Service</label>
+              <input id="clinic-search-input" type="search" class="search-input" placeholder="e.g., dental, pharmacy, OB/GYN, walk-in..." autocomplete="off" />
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label" id="service-filter-label" data-i18n="filterSpecialty">2. Choose Specialty</span>
+            <div class="pill-group" role="group" aria-labelledby="service-filter-label" id="service-pills">
+              <button type="button" class="pill is-active" data-service="all" aria-pressed="true">All Specialties</button>
+              <button type="button" class="pill" data-service="Primary Care" aria-pressed="false">Family Medicine &amp; Primary</button>
+              <button type="button" class="pill" data-service="Dental" aria-pressed="false">Dental &amp; Pediatric Dental</button>
+              <button type="button" class="pill" data-service="OB/GYN" aria-pressed="false">OB/GYN</button>
+              <button type="button" class="pill" data-service="Behavioral Health" aria-pressed="false">Behavioral Health</button>
+              <button type="button" class="pill" data-service="Pharmacy" aria-pressed="false">Pharmacy</button>
+              <button type="button" class="pill" data-service="Same-Day" aria-pressed="false">Same-Day Walk-In</button>
+              <button type="button" class="pill" data-service="School-Based" aria-pressed="false">School-Based Health</button>
+              <button type="button" class="pill" data-service="Social Services" aria-pressed="false">Social Services</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="finder-meta">
+          <p id="clinic-count" class="finder-count" role="status" aria-live="polite">Showing 15 of 15 locations</p>
+          <button type="button" id="reset-filters-btn" class="link-btn" hidden>Reset all filters</button>
+        </div>
+
+        <div id="clinic-grid" class="clinic-grid"></div>
+      </div>
+    </section>
+
+    <!-- Core Clinical Services + Children's Dental Center Spotlight -->
+    <section id="services" class="section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Integrated Community Care</p>
+          <h2 id="services-heading" data-i18n="servicesTitle">Care for Every Stage of Life</h2>
+          <p class="section-sub">
+            Medical, dental, behavioral health, pharmacy, and social services coordinated under one roof—so patients never have to navigate care alone.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card service-card--blue">
+            <span class="service-tag service-tag--blue">Medical</span>
+            <h3>Family Medicine, Pediatrics &amp; Internal Medicine</h3>
+            <p>Preventive checkups, chronic care management, immunizations, LGBTQ+ care, nutrition services, addiction medicine, and farmworker health.</p>
+            <a href="https://www.shawneehealth.com/services/" target="_blank" rel="noopener noreferrer" class="card-link">Explore Medical Services <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="service-card service-card--teal">
+            <span class="service-tag service-tag--teal">Dental Care</span>
+            <h3>General &amp; Children's Dental Center</h3>
+            <p>Routine exams, cleanings, sealants, restorations, and our specialized Children's Dental Center for children 12 months–12 years and youth with special healthcare needs.</p>
+            <a href="https://www.shawneehealth.com/childrens-dental-center/" target="_blank" rel="noopener noreferrer" class="card-link">Visit Children's Dental Center <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="service-card service-card--blue">
+            <span class="service-tag service-tag--blue">Women's Health</span>
+            <h3>OB/GYN &amp; Maternity Care</h3>
+            <p>Comprehensive prenatal, postpartum, gynecological, midwife, and doula-supported care in both Carbondale and Marion.</p>
+            <a href="https://www.shawneehealth.com/locations/shc-obgyn-peds/" target="_blank" rel="noopener noreferrer" class="card-link">View OB/GYN Locations <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="service-card service-card--teal">
+            <span class="service-tag service-tag--teal">Behavioral Health</span>
+            <h3>Counseling &amp; School-Based Support</h3>
+            <p>Confidential individual and family counseling, behavioral health treatment, and partnerships with Carbondale District 95 and Marion CUSD #2 schools.</p>
+            <a href="https://www.shawneehealth.com/locations/behavioral-health-services/" target="_blank" rel="noopener noreferrer" class="card-link">Explore Behavioral Health <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="service-card service-card--gold">
+            <span class="service-tag service-tag--gold">Pharmacy</span>
+            <h3>Drive-Thru Pharmacy &amp; ScriptCenter</h3>
+            <p>Affordable prescriptions for Shawnee Health patients with drive-thru windows in Carbondale &amp; Murphysboro and convenient ScriptCenter pickup in Marion.</p>
+            <a href="https://www.shawneehealth.com/shawnee-health-carbondale-pharmacy/" target="_blank" rel="noopener noreferrer" class="card-link">Pharmacy Hours &amp; Locations <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="service-card service-card--slate">
+            <span class="service-tag service-tag--slate">Social Services</span>
+            <h3>Care Coordination &amp; Enrollment Help</h3>
+            <p>Free assistance with Medicaid, Medicare, and Marketplace enrollment, Adult Protective Services (24/7 emergency line), Healthy Families Illinois, and SAVVY Caregiver.</p>
+            <a href="https://www.shawneehealth.com/locations/shawnee-alliance/" target="_blank" rel="noopener noreferrer" class="card-link">Connect with Social Services <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Same-Day Care & Zero-PHI Privacy Assurance Band -->
+    <section id="same-day" class="section section--navy" aria-labelledby="sameday-heading">
+      <div class="container split-band">
+        <div>
+          <p class="section-kicker section-kicker--light">Urgent Minor Illness &amp; Injury</p>
+          <h2 id="sameday-heading">Need care today? Just walk in.</h2>
+          <p class="split-band__text">
+            Shawnee Health Same Day at <strong>404 S. Lewis Lane, Carbondale</strong> is open 7 days a week—including evenings and weekends—with no appointment required.
+          </p>
+          <ul class="check-list check-list--light">
+            <li>Mon–Fri: 8:00 am – 7:00 pm &middot; Sat: 8:00 am – 5:00 pm &middot; Sun: 11:00 am – 4:00 pm</li>
+            <li>Cough, sore throat, fever, flu, rash, sprains, minor cuts, and allergies</li>
+            <li>Clear zero-PHI public site boundary: personal health data stays securely inside athenahealth</li>
+          </ul>
+        </div>
+        <div class="split-band__actions">
+          <a href="tel:6185199200" class="btn btn--gold btn--lg">Call (618) 519-9200</a>
+          <button type="button" class="btn btn--outline-light btn--lg" data-external-url="https://maps.google.com/?q=404+S+Lewis+Lane+Carbondale+IL+62901" data-external-name="Google Maps Directions" data-external-desc="You are leaving shawneehealth.com to open Google Maps for driving directions to 404 S. Lewis Lane, Carbondale, IL 62901.">
+            Get Driving Directions
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Financial Assistance & One-Click Careers Dual Section -->
+    <section id="financial-help" class="section section--tinted" aria-labelledby="financial-heading">
+      <div class="container dual-cards">
+        <article class="feature-panel">
+          <p class="section-kicker">Financial Assistance</p>
+          <h2 id="financial-heading">No one is turned away for inability to pay.</h2>
+          <p>
+            Shawnee Health accepts Illinois Medicaid, Medicare, and most private insurance plans. If you are uninsured or underinsured, our <strong>Sliding Fee Discount Program</strong> lowers your cost based on household size and income.
+          </p>
+          <ul class="check-list">
+            <li>Free one-on-one help applying for Medicaid, Medicare, or Marketplace coverage</li>
+            <li>Transparent discount tiers—no surprise barriers to primary, dental, or behavioral care</li>
+            <li>Available in English, Spanish, Arabic, and Chinese with free interpretation</li>
+          </ul>
+          <div class="panel-actions">
+            <a href="https://www.shawneehealth.com/resources/financial-assistance/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Sliding Fee Information</a>
+            <a href="tel:6185199200" class="btn btn--outline">Speak with an Enrollment Specialist</a>
+          </div>
+        </article>
+
+        <article id="careers" class="feature-panel feature-panel--careers">
+          <p class="section-kicker">Careers at Shawnee Health &middot; 1-Click Access</p>
+          <h2>Build a meaningful career serving Southern Illinois.</h2>
+          <p>
+            Join a mission-driven team of physicians, nurse practitioners, dentists, counselors, nurses, and community health specialists at a designated Age-Friendly Health System and HRSA Quality Recognition awardee.
+          </p>
+          <ul class="check-list">
+            <li>Direct 1-click access from the top navigation bar to open positions</li>
+            <li>Competitive benefits, collaborative clinics, and mission-focused community impact</li>
+            <li>Equal opportunity provider and employer across Jackson &amp; Williamson counties</li>
+          </ul>
+          <div class="panel-actions">
+            <a href="https://www.shawneehealth.com/join-our-team/" target="_blank" rel="noopener noreferrer" class="btn btn--teal">View Open Positions</a>
+            <a href="https://www.shawneehealth.com/about-us/" target="_blank" rel="noopener noreferrer" class="btn btn--outline">Our Mission &amp; Values</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Built-In WCAG 2.2 AA Brand Contrast & Architecture Transparency Panel -->
+    <section id="wcag-audit" class="section" aria-labelledby="audit-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">RFP Section 2.4 &amp; Section 3.1 Verification</p>
+          <h2 id="audit-heading">WCAG 2.2 Level AA Brand Palette &amp; Accessibility Audit</h2>
+          <p class="section-sub">
+            Zero overlay widgets. Native semantic HTML, 44px+ touch targets, keyboard focus indicators, Arabic RTL layout support, and mathematically verified contrast pairings for every official SHSDC brand color.
+          </p>
+        </div>
+
+        <div class="table-wrap" tabindex="0" role="region" aria-label="WCAG 2.2 AA Brand Contrast Table">
+          <table class="contrast-table">
+            <caption class="sr-only">WCAG 2.2 AA contrast ratio verification for Shawnee Health brand colors</caption>
+            <thead>
+              <tr>
+                <th scope="col">SHSDC Brand Color</th>
+                <th scope="col">Official Hex</th>
+                <th scope="col">On White (#FFFFFF)</th>
+                <th scope="col">WCAG 2.2 AA Compliant Pairing Used in Redesign</th>
+                <th scope="col">Verified Ratio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Shawnee Blue</strong> (Primary)</td>
+                <td><code>#004A87</code></td>
+                <td><span class="badge badge--pass">9.02:1 AAA</span></td>
+                <td>Direct use for headings, primary buttons, links on white &amp; ice-blue <code>#F2F6FA</code></td>
+                <td><strong>9.02:1 (AAA)</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Shawnee Gray</strong> (Primary)</td>
+                <td><code>#76777B</code></td>
+                <td><span class="badge badge--warn">4.47:1 (0.03 short)</span></td>
+                <td>Used for large/UI borders; darkened to Accessible Slate <code>#55585E</code> for normal body text</td>
+                <td><strong>7.13:1 (AAA)</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Shawnee Teal</strong> (Accent)</td>
+                <td><code>#00AEA9</code></td>
+                <td><span class="badge badge--warn">2.75:1 (UI/Accent)</span></td>
+                <td>Darkened to Clinical Teal <code>#006E6A</code> for text/buttons; <code>#00AEA9</code> paired with Navy <code>#0B2D4D</code></td>
+                <td><strong>6.11:1 (AA+)</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Shawnee Yellow</strong> (Accent)</td>
+                <td><code>#FDC743</code></td>
+                <td><span class="badge badge--warn">1.56:1 (Surface)</span></td>
+                <td>Never used as text on white; paired with Deep Clinical Navy <code>#0B2D4D</code> ink for high-visibility badges &amp; CTAs</td>
+                <td><strong>8.97:1 (AAA)</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Shawnee Red</strong> (Accent)</td>
+                <td><code>#FA4238</code></td>
+                <td><span class="badge badge--warn">3.56:1 (Large/UI)</span></td>
+                <td>Darkened to Accessible Crimson <code>#B91C1C</code> for urgent text &amp; alerts on white</td>
+                <td><strong>6.47:1 (AA+)</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Official FQHC Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-heading">Shawnee Health</h2>
+          <p class="footer-text">
+            109 California Street, P.O. Box 577<br />
+            Carterville, IL 62918
+          </p>
+          <p class="footer-text">
+            Phone: <a href="tel:6185199200">(618) 519-9200</a><br />
+            Hearing Impaired: <a href="tel:711">TTY 711</a><br />
+            Para Español: <a href="tel:6185199200">(618) 519-9200 opción 9</a><br />
+            Email: <a href="mailto:shsinfo@shsdc.org">shsinfo@shsdc.org</a>
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-subheading">Patient Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#clinic-finder">All 15 Clinic Locations</a></li>
+            <li><a href="#services">Medical, Dental &amp; Behavioral Health</a></li>
+            <li><a href="#financial-help">Sliding Fee Discount Program</a></li>
+            <li><a href="https://www.shawneehealth.com/resources/patient-portal/" target="_blank" rel="noopener noreferrer">Patient Portal Information</a></li>
+            <li><a href="https://www.shawneehealth.com/join-our-team/" target="_blank" rel="noopener noreferrer">Careers / Join Our Team</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-subheading">Compliance &amp; Rights</h3>
+          <ul class="footer-links">
+            <li><a href="https://www.shawneehealth.com/patientclient-resources/notice-of-privacy-practices/" target="_blank" rel="noopener noreferrer">Notice of Privacy Practices</a></li>
+            <li><a href="https://www.shawneehealth.com/patientclient-resources/patient-rights-responsibilities/" target="_blank" rel="noopener noreferrer">Patient Rights &amp; Responsibilities</a></li>
+            <li><a href="https://www.shawneehealth.com/patientclient-resources/compliance/" target="_blank" rel="noopener noreferrer">Compliance &amp; Section 1557</a></li>
+            <li><a href="https://www.shawneehealth.com/patientclient-resources/acknowledgements-disclaimers/" target="_blank" rel="noopener noreferrer">Acknowledgements &amp; Disclaimers</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p>
+          <strong>FTCA Deemed Facility:</strong> Shawnee Health is a Health Center Program grantee under 42 U.S.C. 254b, and a Federal Tort Claims Act (FTCA)-deemed Public Health Service employee under 42 U.S.C. 233(g)-(n). Shawnee Health Service is an equal opportunity provider and employer.
+        </p>
+        <p class="footer-credit">
+          Interactive Redesign Prototype created by <strong>DynamicDuo LLC</strong> (Ryan Kramer) for SHSDC Website Redesign RFP &middot; Zero-PHI public architecture &middot; WordPress Gutenberg ready.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible External Redirect Expectation Modal (RFP Section 2.1) -->
+  <div id="external-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <h2 id="modal-title" class="modal__title">Leaving Shawnee Health Website</h2>
+      <p id="modal-desc" class="modal__desc"></p>
+      <p class="modal__url" id="modal-url-preview"></p>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--outline" id="modal-cancel-btn" data-close-modal>Stay on shawneehealth.com</button>
+        <a href="#" id="modal-continue-btn" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Continue to External Site</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
